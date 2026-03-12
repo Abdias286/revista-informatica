@@ -1,0 +1,127 @@
+body {
+    background-color: #fbd6d5;
+    font-family: Arial, sans-serif; 
+    color: black;
+    margin: 0;
+    display: flex;
+    justify-content: center; 
+}
+
+#contenedor {
+    width: 90%;
+    max-width: 900px; 
+    padding: 20px 0;
+}
+
+h1 {
+    color: #2e8b57; 
+    font-weight: bold; 
+    font-family: 'Press Start 2P', cursive; 
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+a {
+    color: #4169e1; 
+    text-decoration: none; 
+}
+a:hover {
+    text-decoration: underline; 
+}
+
+.contenido-apartado a {
+    text-decoration: underline;
+    text-decoration-color: #90ee90; 
+}
+
+#menu {
+    background-color: white; 
+    border-radius: 10px; 
+    padding: 15px;
+    text-align: center;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+#menu a {
+    margin: 0 15px;
+    font-size: 1.1rem;
+    font-weight: normal;
+}
+
+.apartado {
+    background-color: white; 
+    border: 5px solid #bd4751;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 30px;
+    display: flex;
+    align-items: flex-start;
+    position: relative;
+}
+
+.contenido-apartado {
+    flex: 1; 
+}
+
+.apartado h2 {
+    font-weight: bold;
+    color: white;
+    background-color: #bd4751; 
+    padding: 5px 10px;
+    display: inline-block; 
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.apartado img {
+    max-width: 200px; 
+    height: auto;
+    margin-left: 20px; 
+    border: 2px solid white; 
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+}
+
+#custompc img {
+    margin-left: 0;
+    margin-right: 20px; 
+}
+
+.destacado-rojo {
+    color: #cc0000;
+    font-weight: bold;
+}
+
+em {
+    font-style: italic;
+}
+
+.flecha-retorno {
+    position: absolute;
+    bottom: 10px;
+    left: 10px; 
+    font-size: 1.8rem;
+    color: white;
+    background-color: white; 
+    color: #4169e1;
+    border: 1px solid #4169e1; 
+    border-radius: 50%; 
+    width: 35px;
+    height: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.2); 
+}
+
+.flecha-retorno:hover {
+    background-color: #f0f0f0; 
+}
